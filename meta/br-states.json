@@ -1,0 +1,191 @@
+[
+  {
+    "uf": "ac",
+    "name": "Acre",
+    "countryCode": "br",
+    "svg": "/br-states/ac.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "al",
+    "name": "Alagoas",
+    "countryCode": "br",
+    "svg": "/br-states/al.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ap",
+    "name": "Amapá",
+    "countryCode": "br",
+    "svg": "/br-states/ap.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "am",
+    "name": "Amazonas",
+    "countryCode": "br",
+    "svg": "/br-states/am.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ba",
+    "name": "Bahia",
+    "countryCode": "br",
+    "svg": "/br-states/ba.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ce",
+    "name": "Ceará",
+    "countryCode": "br",
+    "svg": "/br-states/ce.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "df",
+    "name": "Distrito Federal",
+    "countryCode": "br",
+    "svg": "/br-states/df.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "es",
+    "name": "Espírito Santo",
+    "countryCode": "br",
+    "svg": "/br-states/es.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "go",
+    "name": "Goiás",
+    "countryCode": "br",
+    "svg": "/br-states/go.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ma",
+    "name": "Maranhão",
+    "countryCode": "br",
+    "svg": "/br-states/ma.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "mt",
+    "name": "Mato Grosso",
+    "countryCode": "br",
+    "svg": "/br-states/mt.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ms",
+    "name": "Mato Grosso do Sul",
+    "countryCode": "br",
+    "svg": "/br-states/ms.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "mg",
+    "name": "Minas Gerais",
+    "countryCode": "br",
+    "svg": "/br-states/mg.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "pa",
+    "name": "Pará",
+    "countryCode": "br",
+    "svg": "/br-states/pa.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "pb",
+    "name": "Paraíba",
+    "countryCode": "br",
+    "svg": "/br-states/pb.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "pr",
+    "name": "Paraná",
+    "countryCode": "br",
+    "svg": "/br-states/pr.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "pe",
+    "name": "Pernambuco",
+    "countryCode": "br",
+    "svg": "/br-states/pe.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "pi",
+    "name": "Piauí",
+    "countryCode": "br",
+    "svg": "/br-states/pi.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "rj",
+    "name": "Rio de Janeiro",
+    "countryCode": "br",
+    "svg": "/br-states/rj.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "rn",
+    "name": "Rio Grande do Norte",
+    "countryCode": "br",
+    "svg": "/br-states/rn.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "rs",
+    "name": "Rio Grande do Sul",
+    "countryCode": "br",
+    "svg": "/br-states/rs.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "ro",
+    "name": "Rondônia",
+    "countryCode": "br",
+    "svg": "/br-states/ro.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "rr",
+    "name": "Roraima",
+    "countryCode": "br",
+    "svg": "/br-states/rr.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "sc",
+    "name": "Santa Catarina",
+    "countryCode": "br",
+    "svg": "/br-states/sc.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "sp",
+    "name": "São Paulo",
+    "countryCode": "br",
+    "svg": "/br-states/sp.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "se",
+    "name": "Sergipe",
+    "countryCode": "br",
+    "svg": "/br-states/se.svg",
+    "source": "wikimedia-commons"
+  },
+  {
+    "uf": "to",
+    "name": "Tocantins",
+    "countryCode": "br",
+    "svg": "/br-states/to.svg",
+    "source": "wikimedia-commons"
+  }
+]

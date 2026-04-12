@@ -1,0 +1,578 @@
+[
+  {
+    "slug": "sao-paulo",
+    "name": "São Paulo",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/sao-paulo.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira da cidade de São Paulo.svg"
+  },
+  {
+    "slug": "rio-de-janeiro",
+    "name": "Rio de Janeiro",
+    "uf": "RJ",
+    "countryCode": "br",
+    "svg": "/br-cities/rio-de-janeiro.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira do estado do Rio de Janeiro.svg"
+  },
+  {
+    "slug": "salvador",
+    "name": "Salvador",
+    "uf": "BA",
+    "countryCode": "br",
+    "svg": "/br-cities/salvador.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Salvador.svg"
+  },
+  {
+    "slug": "fortaleza",
+    "name": "Fortaleza",
+    "uf": "CE",
+    "countryCode": "br",
+    "svg": "/br-cities/fortaleza.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Fortaleza.svg"
+  },
+  {
+    "slug": "belo-horizonte",
+    "name": "Belo Horizonte",
+    "uf": "MG",
+    "countryCode": "br",
+    "svg": "/br-cities/belo-horizonte.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Belo Horizonte.svg"
+  },
+  {
+    "slug": "manaus",
+    "name": "Manaus",
+    "uf": "AM",
+    "countryCode": "br",
+    "svg": "/br-cities/manaus.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Manaus.svg"
+  },
+  {
+    "slug": "curitiba",
+    "name": "Curitiba",
+    "uf": "PR",
+    "countryCode": "br",
+    "svg": "/br-cities/curitiba.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Curitiba.svg"
+  },
+  {
+    "slug": "recife",
+    "name": "Recife",
+    "uf": "PE",
+    "countryCode": "br",
+    "svg": "/br-cities/recife.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Recife.svg"
+  },
+  {
+    "slug": "porto-alegre",
+    "name": "Porto Alegre",
+    "uf": "RS",
+    "countryCode": "br",
+    "svg": "/br-cities/porto-alegre.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Porto Alegre.svg"
+  },
+  {
+    "slug": "belem",
+    "name": "Belém",
+    "uf": "PA",
+    "countryCode": "br",
+    "svg": "/br-cities/belem.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Belém.svg"
+  },
+  {
+    "slug": "goiania",
+    "name": "Goiânia",
+    "uf": "GO",
+    "countryCode": "br",
+    "svg": "/br-cities/goiania.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Goiânia.svg"
+  },
+  {
+    "slug": "guarulhos",
+    "name": "Guarulhos",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/guarulhos.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Guarulhos.svg"
+  },
+  {
+    "slug": "campinas",
+    "name": "Campinas",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/campinas.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Campinas do Sul - RS.svg"
+  },
+  {
+    "slug": "sao-luis",
+    "name": "São Luís",
+    "uf": "MA",
+    "countryCode": "br",
+    "svg": "/br-cities/sao-luis.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de São Luís.svg"
+  },
+  {
+    "slug": "maceio",
+    "name": "Maceió",
+    "uf": "AL",
+    "countryCode": "br",
+    "svg": "/br-cities/maceio.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Maceió.svg"
+  },
+  {
+    "slug": "natal",
+    "name": "Natal",
+    "uf": "RN",
+    "countryCode": "br",
+    "svg": "/br-cities/natal.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Natal.svg"
+  },
+  {
+    "slug": "teresina",
+    "name": "Teresina",
+    "uf": "PI",
+    "countryCode": "br",
+    "svg": "/br-cities/teresina.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Teresina.svg"
+  },
+  {
+    "slug": "campo-grande",
+    "name": "Campo Grande",
+    "uf": "MS",
+    "countryCode": "br",
+    "svg": "/br-cities/campo-grande.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Campo Grande.svg"
+  },
+  {
+    "slug": "nova-iguacu",
+    "name": "Nova Iguaçu",
+    "uf": "RJ",
+    "countryCode": "br",
+    "svg": "/br-cities/nova-iguacu.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Nova Iguaçu.svg"
+  },
+  {
+    "slug": "joao-pessoa",
+    "name": "João Pessoa",
+    "uf": "PB",
+    "countryCode": "br",
+    "svg": "/br-cities/joao-pessoa.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de João Pessoa.svg"
+  },
+  {
+    "slug": "osasco",
+    "name": "Osasco",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/osasco.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Osasco.svg"
+  },
+  {
+    "slug": "sao-jose-dos-campos",
+    "name": "São José dos Campos",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/sao-jose-dos-campos.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de São José dos Campos.svg"
+  },
+  {
+    "slug": "ribeirao-preto",
+    "name": "Ribeirão Preto",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/ribeirao-preto.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Ribeirão Preto.svg"
+  },
+  {
+    "slug": "uberlandia",
+    "name": "Uberlândia",
+    "uf": "MG",
+    "countryCode": "br",
+    "svg": "/br-cities/uberlandia.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Uberlândia.svg"
+  },
+  {
+    "slug": "contagem",
+    "name": "Contagem",
+    "uf": "MG",
+    "countryCode": "br",
+    "svg": "/br-cities/contagem.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Contagem - MG.svg"
+  },
+  {
+    "slug": "aracaju",
+    "name": "Aracaju",
+    "uf": "SE",
+    "countryCode": "br",
+    "svg": "/br-cities/aracaju.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Aracaju.svg"
+  },
+  {
+    "slug": "feira-de-santana",
+    "name": "Feira de Santana",
+    "uf": "BA",
+    "countryCode": "br",
+    "svg": "/br-cities/feira-de-santana.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Feira de Santana - J. Kássio.svg"
+  },
+  {
+    "slug": "cuiaba",
+    "name": "Cuiabá",
+    "uf": "MT",
+    "countryCode": "br",
+    "svg": "/br-cities/cuiaba.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Cuiabá.svg"
+  },
+  {
+    "slug": "joinville",
+    "name": "Joinville",
+    "uf": "SC",
+    "countryCode": "br",
+    "svg": "/br-cities/joinville.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Joinville.svg"
+  },
+  {
+    "slug": "londrina",
+    "name": "Londrina",
+    "uf": "PR",
+    "countryCode": "br",
+    "svg": "/br-cities/londrina.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Londrina (alternativa).svg"
+  },
+  {
+    "slug": "ananindeua",
+    "name": "Ananindeua",
+    "uf": "PA",
+    "countryCode": "br",
+    "svg": "/br-cities/ananindeua.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Ananindeua - PA.svg"
+  },
+  {
+    "slug": "porto-velho",
+    "name": "Porto Velho",
+    "uf": "RO",
+    "countryCode": "br",
+    "svg": "/br-cities/porto-velho.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Porto Velho.svg"
+  },
+  {
+    "slug": "serra",
+    "name": "Serra",
+    "uf": "ES",
+    "countryCode": "br",
+    "svg": "/br-cities/serra.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Serra da Raiz-PB.svg"
+  },
+  {
+    "slug": "caxias-do-sul",
+    "name": "Caxias do Sul",
+    "uf": "RS",
+    "countryCode": "br",
+    "svg": "/br-cities/caxias-do-sul.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Caxias do Sul - RS.svg"
+  },
+  {
+    "slug": "vila-velha",
+    "name": "Vila Velha",
+    "uf": "ES",
+    "countryCode": "br",
+    "svg": "/br-cities/vila-velha.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Vila Velha (Espírito Santo).svg"
+  },
+  {
+    "slug": "florianopolis",
+    "name": "Florianópolis",
+    "uf": "SC",
+    "countryCode": "br",
+    "svg": "/br-cities/florianopolis.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Florianópolis.svg"
+  },
+  {
+    "slug": "santos",
+    "name": "Santos",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/santos.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Santos (São Paulo).svg"
+  },
+  {
+    "slug": "diadema",
+    "name": "Diadema",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/diadema.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Diadema - SP.svg"
+  },
+  {
+    "slug": "belford-roxo",
+    "name": "Belford Roxo",
+    "uf": "RJ",
+    "countryCode": "br",
+    "svg": "/br-cities/belford-roxo.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Belford Roxo.svg"
+  },
+  {
+    "slug": "olinda",
+    "name": "Olinda",
+    "uf": "PE",
+    "countryCode": "br",
+    "svg": "/br-cities/olinda.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira Nova Olinda.svg"
+  },
+  {
+    "slug": "sao-vicente",
+    "name": "São Vicente",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/sao-vicente.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de São Vicente.svg"
+  },
+  {
+    "slug": "piracicaba",
+    "name": "Piracicaba",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/piracicaba.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Piracicaba - SP.svg"
+  },
+  {
+    "slug": "volta-redonda",
+    "name": "Volta Redonda",
+    "uf": "RJ",
+    "countryCode": "br",
+    "svg": "/br-cities/volta-redonda.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Volta Redonda.svg"
+  },
+  {
+    "slug": "petropolis",
+    "name": "Petrópolis",
+    "uf": "RJ",
+    "countryCode": "br",
+    "svg": "/br-cities/petropolis.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Petrópolis.svg"
+  },
+  {
+    "slug": "maringa",
+    "name": "Maringá",
+    "uf": "PR",
+    "countryCode": "br",
+    "svg": "/br-cities/maringa.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Maringá - PR.svg"
+  },
+  {
+    "slug": "macapa",
+    "name": "Macapá",
+    "uf": "AP",
+    "countryCode": "br",
+    "svg": "/br-cities/macapa.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Macapá.svg"
+  },
+  {
+    "slug": "rio-branco",
+    "name": "Rio Branco",
+    "uf": "AC",
+    "countryCode": "br",
+    "svg": "/br-cities/rio-branco.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Rio Branco.svg"
+  },
+  {
+    "slug": "boa-vista",
+    "name": "Boa Vista",
+    "uf": "RR",
+    "countryCode": "br",
+    "svg": "/br-cities/boa-vista.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Boa Vista.svg"
+  },
+  {
+    "slug": "palmas",
+    "name": "Palmas",
+    "uf": "TO",
+    "countryCode": "br",
+    "svg": "/br-cities/palmas.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Palmas.svg"
+  },
+  {
+    "slug": "vitoria",
+    "name": "Vitória",
+    "uf": "ES",
+    "countryCode": "br",
+    "svg": "/br-cities/vitoria.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Vitória.svg"
+  },
+  {
+    "slug": "paulista",
+    "name": "Paulista",
+    "uf": "PE",
+    "countryCode": "br",
+    "svg": "/br-cities/paulista.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Retângulo da bandeira paulista com brasão e antigo lema Pro S. Pavlo Fiant Eximia (bandeira alternativa).svg"
+  },
+  {
+    "slug": "limeira",
+    "name": "Limeira",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/limeira.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira Limeira SaoPaulo Brasil.svg"
+  },
+  {
+    "slug": "taboao-da-serra",
+    "name": "Taboão da Serra",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/taboao-da-serra.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Taboão da Serra.svg"
+  },
+  {
+    "slug": "marilia",
+    "name": "Marília",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/marilia.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Marília.svg"
+  },
+  {
+    "slug": "sao-jose",
+    "name": "São José",
+    "uf": "SC",
+    "countryCode": "br",
+    "svg": "/br-cities/sao-jose.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de São José - SC.svg"
+  },
+  {
+    "slug": "bauru",
+    "name": "Bauru",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/bauru.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Bauru - SP.svg"
+  },
+  {
+    "slug": "anapolis",
+    "name": "Anápolis",
+    "uf": "GO",
+    "countryCode": "br",
+    "svg": "/br-cities/anapolis.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Anápolis - GO.svg"
+  },
+  {
+    "slug": "americana",
+    "name": "Americana",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/americana.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Americana - SP.svg"
+  },
+  {
+    "slug": "indaiatuba",
+    "name": "Indaiatuba",
+    "uf": "SP",
+    "countryCode": "br",
+    "svg": "/br-cities/indaiatuba.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Indaiatuba bandeira.svg"
+  },
+  {
+    "slug": "caruaru",
+    "name": "Caruaru",
+    "uf": "PE",
+    "countryCode": "br",
+    "svg": "/br-cities/caruaru.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Caruaru - Proposta por J. Kássio.svg"
+  },
+  {
+    "slug": "petrolina",
+    "name": "Petrolina",
+    "uf": "PE",
+    "countryCode": "br",
+    "svg": "/br-cities/petrolina.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira petrolina.svg"
+  },
+  {
+    "slug": "juiz-de-fora",
+    "name": "Juiz de Fora",
+    "uf": "MG",
+    "countryCode": "br",
+    "svg": "/br-cities/juiz-de-fora.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Juiz de Fora.svg"
+  },
+  {
+    "slug": "cascavel",
+    "name": "Cascavel",
+    "uf": "PR",
+    "countryCode": "br",
+    "svg": "/br-cities/cascavel.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Cascavel (PR).svg"
+  },
+  {
+    "slug": "santa-maria",
+    "name": "Santa Maria",
+    "uf": "RS",
+    "countryCode": "br",
+    "svg": "/br-cities/santa-maria.svg",
+    "source": "wikimedia-commons",
+    "wikimediaTitle": "Bandeira de Santa Maria do Oeste PR.svg"
+  }
+]

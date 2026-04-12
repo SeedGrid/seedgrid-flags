@@ -1,0 +1,402 @@
+[
+  {
+    "code": "us-ak",
+    "abbr": "AK",
+    "name": "Alaska",
+    "countryCode": "us",
+    "svg": "/us-states/ak.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-al",
+    "abbr": "AL",
+    "name": "Alabama",
+    "countryCode": "us",
+    "svg": "/us-states/al.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ar",
+    "abbr": "AR",
+    "name": "Arkansas",
+    "countryCode": "us",
+    "svg": "/us-states/ar.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-az",
+    "abbr": "AZ",
+    "name": "Arizona",
+    "countryCode": "us",
+    "svg": "/us-states/az.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ca",
+    "abbr": "CA",
+    "name": "California",
+    "countryCode": "us",
+    "svg": "/us-states/ca.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-co",
+    "abbr": "CO",
+    "name": "Colorado",
+    "countryCode": "us",
+    "svg": "/us-states/co.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ct",
+    "abbr": "CT",
+    "name": "Connecticut",
+    "countryCode": "us",
+    "svg": "/us-states/ct.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-de",
+    "abbr": "DE",
+    "name": "Delaware",
+    "countryCode": "us",
+    "svg": "/us-states/de.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-fl",
+    "abbr": "FL",
+    "name": "Florida",
+    "countryCode": "us",
+    "svg": "/us-states/fl.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ga",
+    "abbr": "GA",
+    "name": "Georgia",
+    "countryCode": "us",
+    "svg": "/us-states/ga.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-hi",
+    "abbr": "HI",
+    "name": "Hawaii",
+    "countryCode": "us",
+    "svg": "/us-states/hi.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ia",
+    "abbr": "IA",
+    "name": "Iowa",
+    "countryCode": "us",
+    "svg": "/us-states/ia.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-id",
+    "abbr": "ID",
+    "name": "Idaho",
+    "countryCode": "us",
+    "svg": "/us-states/id.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-il",
+    "abbr": "IL",
+    "name": "Illinois",
+    "countryCode": "us",
+    "svg": "/us-states/il.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-in",
+    "abbr": "IN",
+    "name": "Indiana",
+    "countryCode": "us",
+    "svg": "/us-states/in.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ks",
+    "abbr": "KS",
+    "name": "Kansas",
+    "countryCode": "us",
+    "svg": "/us-states/ks.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ky",
+    "abbr": "KY",
+    "name": "Kentucky",
+    "countryCode": "us",
+    "svg": "/us-states/ky.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-la",
+    "abbr": "LA",
+    "name": "Louisiana",
+    "countryCode": "us",
+    "svg": "/us-states/la.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ma",
+    "abbr": "MA",
+    "name": "Massachusetts",
+    "countryCode": "us",
+    "svg": "/us-states/ma.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-md",
+    "abbr": "MD",
+    "name": "Maryland",
+    "countryCode": "us",
+    "svg": "/us-states/md.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-me",
+    "abbr": "ME",
+    "name": "Maine",
+    "countryCode": "us",
+    "svg": "/us-states/me.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-mi",
+    "abbr": "MI",
+    "name": "Michigan",
+    "countryCode": "us",
+    "svg": "/us-states/mi.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-mn",
+    "abbr": "MN",
+    "name": "Minnesota",
+    "countryCode": "us",
+    "svg": "/us-states/mn.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-mo",
+    "abbr": "MO",
+    "name": "Missouri",
+    "countryCode": "us",
+    "svg": "/us-states/mo.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ms",
+    "abbr": "MS",
+    "name": "Mississippi",
+    "countryCode": "us",
+    "svg": "/us-states/ms.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-mt",
+    "abbr": "MT",
+    "name": "Montana",
+    "countryCode": "us",
+    "svg": "/us-states/mt.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nc",
+    "abbr": "NC",
+    "name": "North Carolina",
+    "countryCode": "us",
+    "svg": "/us-states/nc.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nd",
+    "abbr": "ND",
+    "name": "North Dakota",
+    "countryCode": "us",
+    "svg": "/us-states/nd.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ne",
+    "abbr": "NE",
+    "name": "Nebraska",
+    "countryCode": "us",
+    "svg": "/us-states/ne.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nh",
+    "abbr": "NH",
+    "name": "New Hampshire",
+    "countryCode": "us",
+    "svg": "/us-states/nh.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nj",
+    "abbr": "NJ",
+    "name": "New Jersey",
+    "countryCode": "us",
+    "svg": "/us-states/nj.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nm",
+    "abbr": "NM",
+    "name": "New Mexico",
+    "countryCode": "us",
+    "svg": "/us-states/nm.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-nv",
+    "abbr": "NV",
+    "name": "Nevada",
+    "countryCode": "us",
+    "svg": "/us-states/nv.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ny",
+    "abbr": "NY",
+    "name": "New York",
+    "countryCode": "us",
+    "svg": "/us-states/ny.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-oh",
+    "abbr": "OH",
+    "name": "Ohio",
+    "countryCode": "us",
+    "svg": "/us-states/oh.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ok",
+    "abbr": "OK",
+    "name": "Oklahoma",
+    "countryCode": "us",
+    "svg": "/us-states/ok.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-or",
+    "abbr": "OR",
+    "name": "Oregon",
+    "countryCode": "us",
+    "svg": "/us-states/or.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-pa",
+    "abbr": "PA",
+    "name": "Pennsylvania",
+    "countryCode": "us",
+    "svg": "/us-states/pa.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ri",
+    "abbr": "RI",
+    "name": "Rhode Island",
+    "countryCode": "us",
+    "svg": "/us-states/ri.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-sc",
+    "abbr": "SC",
+    "name": "South Carolina",
+    "countryCode": "us",
+    "svg": "/us-states/sc.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-sd",
+    "abbr": "SD",
+    "name": "South Dakota",
+    "countryCode": "us",
+    "svg": "/us-states/sd.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-tn",
+    "abbr": "TN",
+    "name": "Tennessee",
+    "countryCode": "us",
+    "svg": "/us-states/tn.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-tx",
+    "abbr": "TX",
+    "name": "Texas",
+    "countryCode": "us",
+    "svg": "/us-states/tx.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-ut",
+    "abbr": "UT",
+    "name": "Utah",
+    "countryCode": "us",
+    "svg": "/us-states/ut.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-va",
+    "abbr": "VA",
+    "name": "Virginia",
+    "countryCode": "us",
+    "svg": "/us-states/va.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-vt",
+    "abbr": "VT",
+    "name": "Vermont",
+    "countryCode": "us",
+    "svg": "/us-states/vt.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-wa",
+    "abbr": "WA",
+    "name": "Washington",
+    "countryCode": "us",
+    "svg": "/us-states/wa.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-wi",
+    "abbr": "WI",
+    "name": "Wisconsin",
+    "countryCode": "us",
+    "svg": "/us-states/wi.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-wv",
+    "abbr": "WV",
+    "name": "West Virginia",
+    "countryCode": "us",
+    "svg": "/us-states/wv.svg",
+    "source": "flagcdn"
+  },
+  {
+    "code": "us-wy",
+    "abbr": "WY",
+    "name": "Wyoming",
+    "countryCode": "us",
+    "svg": "/us-states/wy.svg",
+    "source": "flagcdn"
+  }
+]
