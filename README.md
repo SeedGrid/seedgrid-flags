@@ -1,21 +1,72 @@
-# SeedGrid Flags
+# 🌍 SeedGrid Flags
 
-Generated package.
+A public, high-quality CDN-like repository for geographic flag assets.
 
-- Countries downloaded: 250/250
-- U.S. states downloaded: 50/50
-- Brazilian states downloaded: 27/27
-- Brazilian cities downloaded: 64/97
+SeedGrid Flags provides SVG flags for:
 
-Folders:
-- countries/
-- us-states/
-- br-states/
-- br-cities/
-- meta/
+- 🌎 Countries
+- 🇺🇸 U.S. States
+- 🇧🇷 Brazilian States
+- 🏙️ Brazilian Cities (best-effort)
 
-Notes:
-- Countries and U.S. states come from flagcdn.
-- Brazilian states prefer flagcdn and fall back to Wikimedia Commons.
-- Brazilian cities are best-effort and remain incomplete by nature.
-- Every saved file is validated to contain SVG markup before being written.
+---
+
+## 🚀 Live Demo
+
+https://flags.seedgrid.com.br
+
+---
+
+## 📦 Usage
+
+You can directly use the flags via URL:
+
+```
+https://flags.seedgrid.com.br/countries/br.svg
+https://flags.seedgrid.com.br/us-states/ca.svg
+https://flags.seedgrid.com.br/br-states/sp.svg
+https://flags.seedgrid.com.br/br-cities/sao-paulo.svg
+```
+
+---
+
+## 📁 Structure
+
+```
+countries/
+us-states/
+br-states/
+br-cities/
+meta/
+```
+
+---
+
+## 🎯 Goals
+
+- Provide a simple, fast, and public flag CDN
+- Maintain clean and consistent naming
+- Be easily consumable by frontend and backend apps
+- Allow community contributions
+
+---
+
+## ⚠️ Notes
+
+- Brazilian cities are **best-effort** and incomplete
+- All assets are validated SVGs
+- Naming is normalized for consistency
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions!
+
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md)
+
+---
+
+## 🏗️ Maintained by
+
+SeedGrid

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>State | Flags SeedGrid</title>
+  <meta name="description" content="See the country flag, the state flag and the available cities.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="icon" href="assets/seedgrid-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/catalog-data.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body data-page="state">
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="./index.html" aria-label="Go to the home page">
+        <img class="brand-logo" src="assets/seedgrid-logo.svg" alt="SeedGrid">
+      </a>
+      <div class="top-actions">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <a id="country-back-link" href="./country.html">Country</a>
+          <span>/</span>
+          <span id="state-crumb">State</span>
+        </nav>
+        <a class="top-link" href="./contribute.html">I want contribute</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="content-section">
+      <div class="container stack">
+        <div id="state-country-summary"></div>
+        <div id="state-summary"></div>
+      </div>
+    </section>
+
+    <section class="content-section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="state-listing-title">Cities</h2>
+          <p id="state-listing-copy">Below are the available cities for this state.</p>
+        </div>
+
+        <div id="state-listing-grid" class="flag-grid"></div>
+        <p id="state-empty" class="empty-state" hidden>No cities registered for this state.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

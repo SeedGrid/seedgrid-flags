@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flags SeedGrid | Countries, States and Cities</title>
+  <meta name="description" content="Find country, state and city flags in a simple SeedGrid browsing experience.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flags SeedGrid | Countries, States and Cities">
+  <meta property="og:description" content="Search and browse countries, states and cities with their flags.">
+  <meta property="og:image" content="assets/seedgrid-logo.svg">
+  <meta property="og:url" content="https://flags.seedgrid.com.br/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flags SeedGrid | Countries, States and Cities">
+  <meta name="twitter:description" content="Search and browse countries, states and cities with their flags.">
+  <link rel="icon" href="assets/seedgrid-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/catalog-data.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="./index.html" aria-label="Go to the home page">
+        <img class="brand-logo" src="assets/seedgrid-logo.svg" alt="SeedGrid">
+      </a>
+      <a class="top-link" href="./contribute.html">I want contribute</a>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Flags SeedGrid</p>
+          <h1>Find the flag you are looking for.</h1>
+          <p class="hero-text">Search by country, state or city. If you prefer, browse the full country list.</p>
+        </div>
+
+        <form class="search-box" role="search">
+          <label class="search-label" for="global-search">What are you looking for?</label>
+          <input id="global-search" name="q" type="search" placeholder="Ex.: Brazil, Sao Paulo, Texas, Recife">
+        </form>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="listing-title">All countries</h2>
+          <p id="listing-copy">Click a flag to open that country page.</p>
+        </div>
+
+        <div id="listing-grid" class="flag-grid"></div>
+        <p id="empty-state" class="empty-state" hidden>No results found.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
