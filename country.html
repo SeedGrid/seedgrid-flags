@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country | Flags SeedGrid</title>
+  <meta name="description" content="See the country flag and the available states.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="icon" href="assets/seedgrid-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/catalog-data.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body data-page="country">
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="./index.html" aria-label="Go to the home page">
+        <img class="brand-logo" src="assets/seedgrid-logo.svg" alt="SeedGrid">
+      </a>
+      <div class="top-actions">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <span id="country-crumb">Country</span>
+        </nav>
+        <a class="top-link" href="./contribute.html">I want contribute</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="content-section">
+      <div class="container">
+        <div id="country-summary"></div>
+      </div>
+    </section>
+
+    <section class="content-section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="country-listing-title">States</h2>
+          <p id="country-listing-copy">Click a state to open the next page.</p>
+        </div>
+
+        <div id="country-listing-grid" class="flag-grid"></div>
+        <p id="country-empty" class="empty-state" hidden>No states registered for this country.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
